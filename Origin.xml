@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DacOrigin xmlns="http://schemas.microsoft.com/sqlserver/dac/Serialization/2012/02">
+  <PackageProperties>
+    <Version>3.1.0.0</Version>
+    <ContainsExportedData>true</ContainsExportedData>
+    <StreamVersions>
+      <Version StreamName="Data">2.0.0.0</Version>
+      <Version StreamName="DeploymentContributors">1.0.0.0</Version>
+    </StreamVersions>
+  </PackageProperties>
+  <Operation>
+    <Identity>fe4fc484-73d7-4e80-99bd-9574c0fa9009</Identity>
+    <Start>2025-11-02T14:08:26.9929791+03:00</Start>
+    <End>0001-01-01T00:00:00.0000000</End>
+    <ProductName>Microsoft.SqlServer.Dac, Version=170.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91</ProductName>
+    <ProductVersion>170.0.96.2</ProductVersion>
+    <ProductSchema>http://schemas.microsoft.com/sqlserver/dac/Serialization/2012/02</ProductSchema>
+  </Operation>
+  <Server>
+    <ServerVersion>Microsoft SQL Server 2019 (RTM-CU27-GDR) (KB5040948) - 15.0.4382.1 (X64) 
+	Jul  1 2024 20:03:23 
+	Copyright (C) 2019 Microsoft Corporation
+	Express Edition (64-bit) on Windows 10 Pro 10.0 &lt;X64&gt; (Build 26100: ) (Hypervisor)
+</ServerVersion>
+    <ObjectCounts>
+      <DatabaseOptions>1</DatabaseOptions>
+      <PermissionStatement>2</PermissionStatement>
+      <SimpleColumn>19</SimpleColumn>
+      <Table>3</Table>
+    </ObjectCounts>
+  </Server>
+  <ExportStatistics>
+    <SourceDatabaseSize>11216</SourceDatabaseSize>
+    <TableRowCountTotalTag>17</TableRowCountTotalTag>
+  </ExportStatistics>
+  <Checksums>
+    <Checksum Uri="/model.xml">1FD15C39D0E5617D078C99EC1D1C77BC99CAC2023A50473F3FD5DD9415CFB7B9</Checksum>
+  </Checksums>
+  <ModelSchemaVersion>2.9</ModelSchemaVersion>
+  <DataPhaseTables>dbo.Amort,dbo.sotr,dbo.OS</DataPhaseTables>
+</DacOrigin>
